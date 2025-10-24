@@ -61,7 +61,6 @@ const MovieSelector = () => {
             </div>
 
             <FormatMovies movies={movies} />
-
         </div>
     )
 }
